@@ -1,9 +1,9 @@
 {
-  "version": "3.0.9",
-  "fileName": "EasyToolCenter-Setup-3.0.9.exe",
-  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.0.9/EasyToolCenter-Setup-3.0.9.exe",
-  "sha256": "67da7c46b5043d7b18b3354b1dc31477fe5b8ae7479ba89b85f066881849e01a",
-  "size": 129665181,
-  "notes": "- 全局圆角升级为 Apple Squircle 连续曲率圆角（主界面、下拉菜单、按钮、卡片、输入框、开关与激活页统一应用，窗口四角同步超椭圆轮廓）\n- 主题切换动效正式替换为定稿三款：A 柔雾淡入、B 流光掠影、C 涟漪扩散（移除旧交错推移与景深缩放）\n- 移除银白极简左上角红黄绿灯，深浅主题右上角统一为精致细线 SVG 窗口按钮",
-  "sig": "Co9yN4h9elPRNx8XFRswOy0l3ypynZm7t+FR5092d9xlYtw5RpPX+4jlj5LPjGvw0QW9v/HJ+AqprRMqGPf1GA=="
+  "version": "3.0.10",
+  "fileName": "EasyToolCenter-Setup-3.0.10.exe",
+  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.0.10/EasyToolCenter-Setup-3.0.10.exe",
+  "sha256": "8704189bd5447c3aef6e3a57dcea4a749b64c81c675f48d06371ff9be98c4ba3",
+  "size": 129669285,
+  "notes": "浅色主题（银白极简）界面结构重置：完全套用石墨深色的布局、组件、圆角 Squircle、界面动效与交互，仅保留浅色系配色；统一顶部窗口按钮与右上角计数圆环、迷你进度条与下拉菜单视觉，移除浅色冗余徽章；三款主题切换动效在浅深同构界面下切换更顺滑",
+  "sig": "QRYxRPCWt+6xXTQfGKjPaleCyn3WHjoLb5kkuW2U9rXUeD79MhNPYLnXZX7EfiwPCtisPWKyk6wxg54M66w1Cg=="
 }
