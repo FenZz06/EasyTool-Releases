@@ -1,9 +1,9 @@
 {
-  "version": "3.0.10",
-  "fileName": "EasyToolCenter-Setup-3.0.10.exe",
-  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.0.10/EasyToolCenter-Setup-3.0.10.exe",
-  "sha256": "8704189bd5447c3aef6e3a57dcea4a749b64c81c675f48d06371ff9be98c4ba3",
-  "size": 129669285,
-  "notes": "浅色主题（银白极简）界面结构重置：完全套用石墨深色的布局、组件、圆角 Squircle、界面动效与交互，仅保留浅色系配色；统一顶部窗口按钮与右上角计数圆环、迷你进度条与下拉菜单视觉，移除浅色冗余徽章；三款主题切换动效在浅深同构界面下切换更顺滑",
-  "sig": "QRYxRPCWt+6xXTQfGKjPaleCyn3WHjoLb5kkuW2U9rXUeD79MhNPYLnXZX7EfiwPCtisPWKyk6wxg54M66w1Cg=="
+  "version": "3.1.0",
+  "fileName": "EasyToolCenter-Setup-3.1.0.exe",
+  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.0/EasyToolCenter-Setup-3.1.0.exe",
+  "sha256": "e908a4e134d376612c630838460cbf62b734f4ca3445e508dd0cffd66deaaa7c",
+  "size": 131845120,
+  "notes": "1. 全新自研安装与卸载界面：超椭圆圆角、玻璃质感深浅主题圆钮切换，告别传统安装向导\n2. 覆盖升级自动识别旧版本，系统卸载与开始菜单入口统一接入新卸载器\n3. 在线静默更新实测通过：后台无弹窗安装、完成后自动重启并保留激活\n4. 卸载精细化收尾：程序目录与临时文件零残留，个人设置与激活记录完整保留",
+  "sig": "nOj0MefegDOBdkLzjfYz+2ujScLUW3u65QMLr5OcHQbQdv8xgoXdcngoJWqgp1NmBiSM8tGXyTaEdmFkOYzfhQ=="
 }
