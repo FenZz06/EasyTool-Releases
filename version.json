@@ -1,9 +1,9 @@
 {
-  "version": "3.1.3",
-  "fileName": "EasyToolCenter-Setup-3.1.3.exe",
-  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.3/EasyToolCenter-Setup-3.1.3.exe",
-  "sha256": "a900931af808544ec71b49349259d5ce5a7446eee1b9c12b87d48bedae9b17e5",
-  "size": 131869696,
-  "notes": "新增启动入场动效「极致叠卡」：二阶物理弹簧曲线 + 超椭圆无缩放舒展（文字零模糊）+ 叠卡纵深收拢，深浅双主题适配；启动速度保持约 0.9s 不变",
-  "sig": "7k9qrHJJxEE0mf6bOPMeGwjlPYvB+V1QSLSIbcqBQ5CK/Lyz8R1x15tTMzGzSAhGduJAcnJdXa8fjWiLDzlkQw=="
+  "version": "3.1.4",
+  "fileName": "EasyToolCenter-Setup-3.1.4.exe",
+  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.4/EasyToolCenter-Setup-3.1.4.exe",
+  "sha256": "736b8406e4a6da3f61f16f73ee003dfa51b786bd7b0901767267455caaca4e89",
+  "size": 131863040,
+  "notes": "修复更新后设置恢复默认：全部设置持久化到 %AppData%\\NCM转MP3工具\\界面设置.json（位于安装目录外，覆盖安装与在线静默更新均不丢失），localStorage 作首屏零闪烁缓存\n持久化覆盖完整：页面过渡动画、卡片悬停反馈、主题切换动效 A/B/C、自动打开目录、NCM 自动监测开关（开启状态重启后自动恢复监听）与手动输入路径、各转换页独立输出位置、下拉格式参数与文本参数（如抠底色）\n修复收到后端状态消息时各页独立输出目录被全局默认路径覆盖的问题；同步更新后仅保留页面超椭圆外框不动",
+  "sig": "D4hUnMESD5MHNaoparxcI0O8cPKyslPyLV2ETHpkQQBBXlNmdBKQ06TUzniMmtUVz6C1ztoVFKRLdczNfZBGZQ=="
 }
