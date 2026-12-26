@@ -1,9 +1,9 @@
 {
-  "version": "3.0.8",
-  "fileName": "EasyToolCenter-Setup-3.0.8.exe",
-  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.0.8/EasyToolCenter-Setup-3.0.8.exe",
-  "sha256": "5fa8adc86359306243be2b0782fd5bb730d01676103d17cc8614279b4875e501",
-  "size": 129658510,
-  "notes": "- 重做右上角窗口控制按钮：细线圆角 SVG 图标，支持最大化/还原图标切换，柔和悬停反馈\n- 修复拖入框悬停发光在左右两侧出现硬切亮带的问题，收敛光晕并增加内边距\n- 优化窗口四角曲率（30px 连续曲率圆角），消除左上角近似直角观感",
-  "sig": "vMcjek59GPbfuML/dgpKiwZjECJsv5wn0344FRq4wqJDqQOpOdbVRkTOxha5YTKrzp2nd/1KTpIZO+zBEHLP3A=="
+  "version": "3.0.9",
+  "fileName": "EasyToolCenter-Setup-3.0.9.exe",
+  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.0.9/EasyToolCenter-Setup-3.0.9.exe",
+  "sha256": "67da7c46b5043d7b18b3354b1dc31477fe5b8ae7479ba89b85f066881849e01a",
+  "size": 129665181,
+  "notes": "- 全局圆角升级为 Apple Squircle 连续曲率圆角（主界面、下拉菜单、按钮、卡片、输入框、开关与激活页统一应用，窗口四角同步超椭圆轮廓）\n- 主题切换动效正式替换为定稿三款：A 柔雾淡入、B 流光掠影、C 涟漪扩散（移除旧交错推移与景深缩放）\n- 移除银白极简左上角红黄绿灯，深浅主题右上角统一为精致细线 SVG 窗口按钮",
+  "sig": "Co9yN4h9elPRNx8XFRswOy0l3ypynZm7t+FR5092d9xlYtw5RpPX+4jlj5LPjGvw0QW9v/HJ+AqprRMqGPf1GA=="
 }
