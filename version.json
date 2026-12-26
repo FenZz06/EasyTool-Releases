@@ -1,9 +1,9 @@
 {
-  "version": "3.1.0",
-  "fileName": "EasyToolCenter-Setup-3.1.0.exe",
-  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.0/EasyToolCenter-Setup-3.1.0.exe",
-  "sha256": "e908a4e134d376612c630838460cbf62b734f4ca3445e508dd0cffd66deaaa7c",
-  "size": 131845120,
-  "notes": "1. 全新自研安装与卸载界面：超椭圆圆角、玻璃质感深浅主题圆钮切换，告别传统安装向导\n2. 覆盖升级自动识别旧版本，系统卸载与开始菜单入口统一接入新卸载器\n3. 在线静默更新实测通过：后台无弹窗安装、完成后自动重启并保留激活\n4. 卸载精细化收尾：程序目录与临时文件零残留，个人设置与激活记录完整保留",
-  "sig": "nOj0MefegDOBdkLzjfYz+2ujScLUW3u65QMLr5OcHQbQdv8xgoXdcngoJWqgp1NmBiSM8tGXyTaEdmFkOYzfhQ=="
+  "version": "3.1.1",
+  "fileName": "EasyToolCenter-Setup-3.1.1.exe",
+  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.1/EasyToolCenter-Setup-3.1.1.exe",
+  "sha256": "f0662f92101e2387ddb6f3bcaea1aa604bf3b276f9e4c9bf607b6525dadb8474",
+  "size": 131856384,
+  "notes": "1. 按反馈撤回内部组件的全局 Squircle 圆角，恢复原有普通圆角造型\n2. 仅保留最外层窗口为 Apple Squircle 超椭圆轮廓\n3. 深浅双主题界面、三款主题切换动效与自研安装卸载外壳保持不变",
+  "sig": "aEwccDXCFRkR3O8tr9mYxVt1Exf9oXHzcJKjEEhhfSUrh3zQSpgG2aDfePUNy5Drkvumpxyroo4JCB4hLqBjxA=="
 }
