@@ -1,9 +1,9 @@
 {
-  "version": "3.0.6",
-  "fileName": "EasyToolCenter-Setup-3.0.6.exe",
-  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.0.6/EasyToolCenter-Setup-3.0.6.exe",
-  "sha256": "a76de1cb7b3b85e8a6672f1148f3a582ff6f9d3d5de71edd5aa207227638a6ba",
-  "size": 129683810,
-  "notes": "1. 下载器升级：多源自动切换 + 断点续传（中断保留进度不重头）\n2. 下载卡片显示实时速度与线路，支持一键复制多线路链接到迅雷\n3. 强制开启 TLS 1.2，兼容国内直连弱网环境",
-  "sig": "15RUCSYGOUVm6JZBris2W18EKC6yo4sddrG/MIxQEu+4Bgj2/cCbrff8NtMW0+mj5L9R4vBPaERvyr9bMWPb+A=="
+  "version": "3.0.7",
+  "fileName": "EasyToolCenter-Setup-3.0.7.exe",
+  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.0.7/EasyToolCenter-Setup-3.0.7.exe",
+  "sha256": "101a45ad3aa3b7bcc716b84611204e03221ef2cef05e3a842f77905c5a138470",
+  "size": 129671087,
+  "notes": "移除设置页右上角多余的界面风格文字，版面更干净\nNCM 文件夹自动监测新增「选择」按钮，可直接弹出系统目录选择框选择文件夹，监测开启时选定后自动切换监测目录",
+  "sig": "L7mO1KhmfoqwXzwT25W1pIimTumcNHzYvx3HyFWOrHjsc6FO8VJaqx+HBpfdbBFNIPzd7o5KfnXscrqKQGUobQ=="
 }
