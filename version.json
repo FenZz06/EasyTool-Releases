@@ -1,9 +1,9 @@
 {
-  "version": "3.0.5",
-  "fileName": "EasyToolCenter-Setup-3.0.5.exe",
-  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.0.5/EasyToolCenter-Setup-3.0.5.exe",
-  "sha256": "1683a1479e9c90e405b79e9f55a8e8d717a31a6553bc113bed38d55440da9fa2",
-  "size": 129672607,
-  "notes": "1. 新增联网检查更新与离线优先模式\n2. 真 Squircle 窗口与界面细节优化",
-  "sig": "OxtHsKfgD0AXJsvQnwPOaEkpDefd13+ilsd9EIn47YhKZYJ9C2rlqIGqOARN8f3v5ZGhSCIf6/VRXEdD9dDcKA=="
+  "version": "3.0.6",
+  "fileName": "EasyToolCenter-Setup-3.0.6.exe",
+  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.0.6/EasyToolCenter-Setup-3.0.6.exe",
+  "sha256": "736edcc89a3a2d4a8aaf5a5006c2a01038b2bf6536fcf68ee6c89c3d158f9b37",
+  "size": 129672611,
+  "notes": "1. 下载器升级：多源自动切换 + 断点续传（中断保留进度不重头）\n2. 下载卡片显示实时速度与线路，支持一键复制多线路链接到迅雷\n3. 强制开启 TLS 1.2，兼容国内直连弱网环境",
+  "sig": "hynU9gCVIqm43wY2E2AefvGVVDtC/tH0RQu1fMMXB3gCBw+ZVft2I93R9H4WAfzQa692zrmpV5hXzXzvwsXFnQ=="
 }
