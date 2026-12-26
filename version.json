@@ -1,0 +1,9 @@
+{
+  "version": "3.0.5",
+  "fileName": "EasyToolCenter-Setup-3.0.5.exe",
+  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.0.5/EasyToolCenter-Setup-3.0.5.exe",
+  "sha256": "1683a1479e9c90e405b79e9f55a8e8d717a31a6553bc113bed38d55440da9fa2",
+  "size": 129672607,
+  "notes": "1. 新增联网检查更新与离线优先模式\n2. 真 Squircle 窗口与界面细节优化",
+  "sig": "OxtHsKfgD0AXJsvQnwPOaEkpDefd13+ilsd9EIn47YhKZYJ9C2rlqIGqOARN8f3v5ZGhSCIf6/VRXEdD9dDcKA=="
+}
