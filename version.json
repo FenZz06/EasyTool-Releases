@@ -1,9 +1,9 @@
 {
-  "version": "3.1.1",
-  "fileName": "EasyToolCenter-Setup-3.1.1.exe",
-  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.1/EasyToolCenter-Setup-3.1.1.exe",
-  "sha256": "7d750227684bc464b1926cbc1832fc1c6081a64f62c17cb0fe377d98998ab2c0",
-  "size": 131855872,
-  "notes": "1. 按反馈撤回内部组件的全局 Squircle 圆角，恢复原有普通圆角造型\n2. 仅保留最外层窗口为 Apple Squircle 超椭圆轮廓\n3. 深浅双主题界面、三款主题切换动效与自研安装卸载外壳保持不变",
-  "sig": "glL3aOpyZm6a1Zg5MNOP2F9XkPUm37K8ebUOglHJJ7NFSoQQsGdF5F0Mek6nbP7D4RyeZZ43F3H3cNqeqrh1CA=="
+  "version": "3.1.2",
+  "fileName": "EasyToolCenter-Setup-3.1.2.exe",
+  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.2/EasyToolCenter-Setup-3.1.2.exe",
+  "sha256": "799787e4ede4ec47144a44256ced6d7efefc88531608debb9885b50ea8d79627",
+  "size": 131857408,
+  "notes": "1. 修复启动白屏加载慢：绕开虚拟主机 HTTPS 导航固定的 2 秒挂起，改用本地文件直读，启动到界面可用从约 4 秒缩短至约 0.9 秒\n2. 拖入文件上传改走原生消息分块流控通道，无网络跨域开销，大文件上传更快更稳",
+  "sig": "Vc7HdxOJLgb2HbLjS9Cu/RLnjPFQDlrJWYpLtU4KQIuCJEKFC32i+xOS7BX/c6MQ1Nb5RrhZwN10Ek7QXg8W3w=="
 }
