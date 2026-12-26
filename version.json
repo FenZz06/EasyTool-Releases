@@ -1,9 +1,9 @@
 {
-  "version": "3.1.2",
-  "fileName": "EasyToolCenter-Setup-3.1.2.exe",
-  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.2/EasyToolCenter-Setup-3.1.2.exe",
-  "sha256": "799787e4ede4ec47144a44256ced6d7efefc88531608debb9885b50ea8d79627",
-  "size": 131857408,
-  "notes": "1. 修复启动白屏加载慢：绕开虚拟主机 HTTPS 导航固定的 2 秒挂起，改用本地文件直读，启动到界面可用从约 4 秒缩短至约 0.9 秒\n2. 拖入文件上传改走原生消息分块流控通道，无网络跨域开销，大文件上传更快更稳",
-  "sig": "Vc7HdxOJLgb2HbLjS9Cu/RLnjPFQDlrJWYpLtU4KQIuCJEKFC32i+xOS7BX/c6MQ1Nb5RrhZwN10Ek7QXg8W3w=="
+  "version": "3.1.3",
+  "fileName": "EasyToolCenter-Setup-3.1.3.exe",
+  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.3/EasyToolCenter-Setup-3.1.3.exe",
+  "sha256": "a900931af808544ec71b49349259d5ce5a7446eee1b9c12b87d48bedae9b17e5",
+  "size": 131869696,
+  "notes": "新增启动入场动效「极致叠卡」：二阶物理弹簧曲线 + 超椭圆无缩放舒展（文字零模糊）+ 叠卡纵深收拢，深浅双主题适配；启动速度保持约 0.9s 不变",
+  "sig": "7k9qrHJJxEE0mf6bOPMeGwjlPYvB+V1QSLSIbcqBQ5CK/Lyz8R1x15tTMzGzSAhGduJAcnJdXa8fjWiLDzlkQw=="
 }
