@@ -2,8 +2,8 @@
   "version": "3.1.1",
   "fileName": "EasyToolCenter-Setup-3.1.1.exe",
   "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.1/EasyToolCenter-Setup-3.1.1.exe",
-  "sha256": "f0662f92101e2387ddb6f3bcaea1aa604bf3b276f9e4c9bf607b6525dadb8474",
-  "size": 131856384,
+  "sha256": "7d750227684bc464b1926cbc1832fc1c6081a64f62c17cb0fe377d98998ab2c0",
+  "size": 131855872,
   "notes": "1. 按反馈撤回内部组件的全局 Squircle 圆角，恢复原有普通圆角造型\n2. 仅保留最外层窗口为 Apple Squircle 超椭圆轮廓\n3. 深浅双主题界面、三款主题切换动效与自研安装卸载外壳保持不变",
-  "sig": "aEwccDXCFRkR3O8tr9mYxVt1Exf9oXHzcJKjEEhhfSUrh3zQSpgG2aDfePUNy5Drkvumpxyroo4JCB4hLqBjxA=="
+  "sig": "glL3aOpyZm6a1Zg5MNOP2F9XkPUm37K8ebUOglHJJ7NFSoQQsGdF5F0Mek6nbP7D4RyeZZ43F3H3cNqeqrh1CA=="
 }
