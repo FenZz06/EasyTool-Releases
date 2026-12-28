@@ -4,6 +4,6 @@
   "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.5/EasyToolCenter-Setup-3.1.5.exe",
   "sha256": "8a709aec0f202bfe173bb9e93c3ca77a546d56666d9b35e573926386c5a3488c",
   "size": 131875328,
-  "notes": "1. 全局字体清晰度升级：主界面最低 12px、正文/表单 13px、标签与文件名 14px、页标题 28px，清理原先大量 9–11px 小字。\\n2. 配套调整输入框、下拉框、按钮、侧栏、文件卡片与开关尺寸，文字与控件比例更协调。\\n3. 默认窗口提升至 1320×840（自适应屏幕工作区），同步优化银白/石墨双主题与激活页字号。",
-  "sig": "8zracw9IcFHNsg56+EorNR+rUVCef/PEUQm23xIHRZw8HIPmlvecyADxzpR4PKfKbYkuVKLvLd4d64Pm9C9mZw=="
+  "notes": "1. 全局字体清晰度升级：主界面最低 12px、正文/表单 13px、标签与文件名 14px、页标题 28px，清理原先大量 9–11px 小字。\n2. 配套调整输入框、下拉框、按钮、侧栏、文件卡片与开关尺寸，文字与控件比例更协调。\n3. 默认窗口提升至 1320×840（自适应屏幕工作区），同步优化银白/石墨双主题与激活页字号。",
+  "sig": "dAXwx2bQZHzQ/Hstebb4G4Diu6YGxoD8fKtGNxvCvPfWZ4s4hIT7irwcGezUtvEF/842yzEKZP50969/WoasHw=="
 }
