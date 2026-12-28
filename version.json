@@ -1,9 +1,9 @@
 {
-  "version": "3.1.4",
-  "fileName": "EasyToolCenter-Setup-3.1.4.exe",
-  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.4/EasyToolCenter-Setup-3.1.4.exe",
-  "sha256": "736b8406e4a6da3f61f16f73ee003dfa51b786bd7b0901767267455caaca4e89",
-  "size": 131863040,
-  "notes": "修复更新后设置恢复默认：全部设置持久化到 %AppData%\\NCM转MP3工具\\界面设置.json（位于安装目录外，覆盖安装与在线静默更新均不丢失），localStorage 作首屏零闪烁缓存\n持久化覆盖完整：页面过渡动画、卡片悬停反馈、主题切换动效 A/B/C、自动打开目录、NCM 自动监测开关（开启状态重启后自动恢复监听）与手动输入路径、各转换页独立输出位置、下拉格式参数与文本参数（如抠底色）\n修复收到后端状态消息时各页独立输出目录被全局默认路径覆盖的问题；同步更新后仅保留页面超椭圆外框不动",
-  "sig": "D4hUnMESD5MHNaoparxcI0O8cPKyslPyLV2ETHpkQQBBXlNmdBKQ06TUzniMmtUVz6C1ztoVFKRLdczNfZBGZQ=="
+  "version": "3.1.5",
+  "fileName": "EasyToolCenter-Setup-3.1.5.exe",
+  "url": "https://github.com/FenZz06/EasyTool-Releases/releases/download/v3.1.5/EasyToolCenter-Setup-3.1.5.exe",
+  "sha256": "8a709aec0f202bfe173bb9e93c3ca77a546d56666d9b35e573926386c5a3488c",
+  "size": 131875328,
+  "notes": "1. 全局字体清晰度升级：主界面最低 12px、正文/表单 13px、标签与文件名 14px、页标题 28px，清理原先大量 9–11px 小字。\\n2. 配套调整输入框、下拉框、按钮、侧栏、文件卡片与开关尺寸，文字与控件比例更协调。\\n3. 默认窗口提升至 1320×840（自适应屏幕工作区），同步优化银白/石墨双主题与激活页字号。",
+  "sig": "8zracw9IcFHNsg56+EorNR+rUVCef/PEUQm23xIHRZw8HIPmlvecyADxzpR4PKfKbYkuVKLvLd4d64Pm9C9mZw=="
 }
